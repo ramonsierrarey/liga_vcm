@@ -1,7 +1,7 @@
 {
  "team": "Feel Alcobendas",
  "group": "Femenino · Oro · Fase 1 · Grupo B",
- "fetched_at": "2026-11-29T11:13:57+01:00",
+ "fetched_at": "2026-11-29T20:10:51+01:00",
  "source": "https://www.voleibolcentromadrid.com/liga?gender=F&level=ORO&status=all",
  "standings": [
   {
@@ -20,6 +20,20 @@
   },
   {
    "pos": 2,
+   "team": "Chipirón",
+   "pj": 6,
+   "g3": 3,
+   "g2": 2,
+   "p1": 1,
+   "p0": 0,
+   "sf": 17,
+   "sc": 9,
+   "pf": 570,
+   "pc": 518,
+   "pts": 14
+  },
+  {
+   "pos": 3,
    "team": "Gladiadoras",
    "pj": 5,
    "g3": 4,
@@ -33,21 +47,21 @@
    "pts": 12
   },
   {
-   "pos": 3,
-   "team": "Chipirón",
+   "pos": 4,
+   "team": "NewTeam",
    "pj": 5,
-   "g3": 2,
-   "g2": 2,
+   "g3": 1,
+   "g2": 1,
    "p1": 1,
-   "p0": 0,
-   "sf": 14,
-   "sc": 9,
-   "pf": 495,
-   "pc": 458,
-   "pts": 11
+   "p0": 2,
+   "sf": 10,
+   "sc": 11,
+   "pf": 447,
+   "pc": 437,
+   "pts": 6
   },
   {
-   "pos": 4,
+   "pos": 5,
    "team": "CV Ciudad de Guadalajara",
    "pj": 5,
    "g3": 1,
@@ -61,46 +75,32 @@
    "pts": 6
   },
   {
-   "pos": 5,
-   "team": "Club Irlandesas",
-   "pj": 5,
-   "g3": 2,
-   "g2": 0,
-   "p1": 0,
+   "pos": 6,
+   "team": "VK Voley",
+   "pj": 6,
+   "g3": 1,
+   "g2": 1,
+   "p1": 1,
    "p0": 3,
-   "sf": 7,
-   "sc": 10,
-   "pf": 339,
-   "pc": 390,
+   "sf": 9,
+   "sc": 15,
+   "pf": 494,
+   "pc": 545,
    "pts": 6
   },
   {
-   "pos": 6,
-   "team": "VK Voley",
-   "pj": 5,
-   "g3": 1,
-   "g2": 1,
-   "p1": 0,
-   "p0": 3,
-   "sf": 7,
-   "sc": 12,
-   "pf": 392,
-   "pc": 443,
-   "pts": 5
-  },
-  {
    "pos": 7,
-   "team": "NewTeam",
-   "pj": 4,
-   "g3": 1,
+   "team": "Club Irlandesas",
+   "pj": 6,
+   "g3": 2,
    "g2": 0,
-   "p1": 1,
-   "p0": 2,
+   "p1": 0,
+   "p0": 4,
    "sf": 7,
-   "sc": 9,
-   "pf": 345,
-   "pc": 335,
-   "pts": 4
+   "sc": 13,
+   "pf": 399,
+   "pc": 465,
+   "pts": 6
   },
   {
    "pos": 8,
@@ -598,10 +598,20 @@
    "date": "2026-11-29",
    "time": "09:30",
    "court": "Greenfield 1Abre en una ventana nueva.",
-   "round": null,
-   "result": null,
+   "round": 7,
+   "result": {
+    "home": 3,
+    "away": 2,
+    "sets": [
+     "18-25",
+     "25-22",
+     "19-25",
+     "25-22",
+     "15-8"
+    ]
+   },
    "url": "https://www.voleibolcentromadrid.com/partidos/1764",
-   "status": "confirmado"
+   "status": "jugado"
   },
   {
    "id": "1765",
@@ -610,10 +620,18 @@
    "date": "2026-11-29",
    "time": "13:30",
    "court": "Richmond 2Abre en una ventana nueva.",
-   "round": null,
-   "result": null,
+   "round": 7,
+   "result": {
+    "home": 3,
+    "away": 0,
+    "sets": [
+     "25-22",
+     "25-23",
+     "25-15"
+    ]
+   },
    "url": "https://www.voleibolcentromadrid.com/partidos/1765",
-   "status": "confirmado"
+   "status": "jugado"
   },
   {
    "id": "1767",
@@ -622,7 +640,7 @@
    "date": "2026-11-29",
    "time": "18:40",
    "court": "Newman 1Abre en una ventana nueva.",
-   "round": null,
+   "round": 7,
    "result": null,
    "url": "https://www.voleibolcentromadrid.com/partidos/1767",
    "status": "confirmado"
@@ -634,7 +652,7 @@
    "date": "2026-11-29",
    "time": "19:30",
    "court": "Richmond 3Abre en una ventana nueva.",
-   "round": null,
+   "round": 7,
    "result": null,
    "url": "https://www.voleibolcentromadrid.com/partidos/1766",
    "status": "confirmado"
