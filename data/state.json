@@ -1,7 +1,7 @@
 {
  "team": "Feel Alcobendas",
  "group": "Femenino · Oro · Fase 1 · Grupo B",
- "fetched_at": "2026-11-29T20:10:51+01:00",
+ "fetched_at": "2026-11-30T02:54:19+01:00",
  "source": "https://www.voleibolcentromadrid.com/liga?gender=F&level=ORO&status=all",
  "standings": [
   {
@@ -35,19 +35,33 @@
   {
    "pos": 3,
    "team": "Gladiadoras",
-   "pj": 5,
+   "pj": 6,
    "g3": 4,
    "g2": 0,
-   "p1": 0,
+   "p1": 1,
    "p0": 1,
-   "sf": 13,
-   "sc": 5,
-   "pf": 430,
-   "pc": 390,
-   "pts": 12
+   "sf": 15,
+   "sc": 8,
+   "pf": 525,
+   "pc": 490,
+   "pts": 13
   },
   {
    "pos": 4,
+   "team": "CV Ciudad de Guadalajara",
+   "pj": 6,
+   "g3": 2,
+   "g2": 1,
+   "p1": 1,
+   "p0": 2,
+   "sf": 13,
+   "sc": 13,
+   "pf": 545,
+   "pc": 541,
+   "pts": 9
+  },
+  {
+   "pos": 5,
    "team": "NewTeam",
    "pj": 5,
    "g3": 1,
@@ -58,20 +72,6 @@
    "sc": 11,
    "pf": 447,
    "pc": 437,
-   "pts": 6
-  },
-  {
-   "pos": 5,
-   "team": "CV Ciudad de Guadalajara",
-   "pj": 5,
-   "g3": 1,
-   "g2": 1,
-   "p1": 1,
-   "p0": 2,
-   "sf": 10,
-   "sc": 12,
-   "pf": 455,
-   "pc": 467,
    "pts": 6
   },
   {
@@ -105,30 +105,30 @@
   {
    "pos": 8,
    "team": "Feel Alcobendas",
-   "pj": 4,
+   "pj": 5,
    "g3": 1,
    "g2": 0,
    "p1": 1,
-   "p0": 2,
-   "sf": 6,
-   "sc": 9,
-   "pf": 308,
-   "pc": 317,
+   "p0": 3,
+   "sf": 7,
+   "sc": 12,
+   "pf": 382,
+   "pc": 407,
    "pts": 4
   },
   {
    "pos": 9,
    "team": "Plaza Castilla A",
-   "pj": 5,
+   "pj": 6,
    "g3": 0,
-   "g2": 0,
+   "g2": 1,
    "p1": 1,
    "p0": 4,
-   "sf": 3,
-   "sc": 15,
-   "pf": 322,
-   "pc": 425,
-   "pts": 1
+   "sf": 6,
+   "sc": 17,
+   "pf": 422,
+   "pc": 520,
+   "pts": 3
   }
  ],
  "matches": [
@@ -641,9 +641,19 @@
    "time": "18:40",
    "court": "Newman 1Abre en una ventana nueva.",
    "round": 7,
-   "result": null,
+   "result": {
+    "home": 3,
+    "away": 2,
+    "sets": [
+     "15-25",
+     "25-17",
+     "25-17",
+     "20-25",
+     "15-11"
+    ]
+   },
    "url": "https://www.voleibolcentromadrid.com/partidos/1767",
-   "status": "confirmado"
+   "status": "jugado"
   },
   {
    "id": "1766",
@@ -653,9 +663,18 @@
    "time": "19:30",
    "court": "Richmond 3Abre en una ventana nueva.",
    "round": 7,
-   "result": null,
+   "result": {
+    "home": 1,
+    "away": 3,
+    "sets": [
+     "25-15",
+     "22-25",
+     "13-25",
+     "14-25"
+    ]
+   },
    "url": "https://www.voleibolcentromadrid.com/partidos/1766",
-   "status": "confirmado"
+   "status": "jugado"
   },
   {
    "id": "1752",
@@ -740,7 +759,9 @@
    "confirmed",
    "reminder"
   ],
-  "1752": [],
+  "1752": [
+   "reminder"
+  ],
   "1766": [
    "confirmed",
    "reminder"
