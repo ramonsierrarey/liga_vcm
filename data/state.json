@@ -1,7 +1,7 @@
 {
  "team": "Feel Alcobendas",
  "group": "Femenino · Oro · Fase 1 · Grupo B",
- "fetched_at": "2026-11-30T12:28:28+01:00",
+ "fetched_at": "2026-12-01T02:50:39+01:00",
  "source": "https://www.voleibolcentromadrid.com/liga?gender=F&level=ORO&status=all",
  "standings": [
   {
@@ -62,6 +62,20 @@
   },
   {
    "pos": 5,
+   "team": "Club Irlandesas",
+   "pj": 7,
+   "g3": 3,
+   "g2": 0,
+   "p1": 0,
+   "p0": 4,
+   "sf": 10,
+   "sc": 13,
+   "pf": 476,
+   "pc": 528,
+   "pts": 9
+  },
+  {
+   "pos": 6,
    "team": "NewTeam",
    "pj": 5,
    "g3": 1,
@@ -75,7 +89,7 @@
    "pts": 6
   },
   {
-   "pos": 6,
+   "pos": 7,
    "team": "VK Voley",
    "pj": 6,
    "g3": 1,
@@ -89,31 +103,17 @@
    "pts": 6
   },
   {
-   "pos": 7,
-   "team": "Club Irlandesas",
-   "pj": 6,
-   "g3": 2,
-   "g2": 0,
-   "p1": 0,
-   "p0": 4,
-   "sf": 7,
-   "sc": 13,
-   "pf": 399,
-   "pc": 465,
-   "pts": 6
-  },
-  {
    "pos": 8,
    "team": "Feel Alcobendas",
-   "pj": 5,
+   "pj": 6,
    "g3": 1,
    "g2": 0,
    "p1": 1,
-   "p0": 3,
+   "p0": 4,
    "sf": 7,
-   "sc": 12,
-   "pf": 382,
-   "pc": 407,
+   "sc": 15,
+   "pf": 445,
+   "pc": 484,
    "pts": 4
   },
   {
@@ -684,16 +684,24 @@
    "time": "21:30",
    "court": "Luis Buñuel · Campo voleibol",
    "round": 4,
-   "result": null,
+   "result": {
+    "home": 3,
+    "away": 0,
+    "sets": [
+     "25-15",
+     "25-23",
+     "27-25"
+    ]
+   },
    "url": "https://www.voleibolcentromadrid.com/partidos/1752",
-   "status": "provisional"
+   "status": "jugado"
   },
   {
    "id": "1754",
    "home": "Gladiadoras",
    "away": "Chipirón",
    "date": "2026-12-10",
-   "time": "19:40",
+   "time": "19:50",
    "court": "Valdefuentes 1Abre en una ventana nueva.",
    "round": 4,
    "result": null,
@@ -704,13 +712,61 @@
    "id": "1747",
    "home": "NewTeam",
    "away": "Feel Alcobendas",
-   "date": "2026-12-20",
-   "time": null,
-   "court": "",
+   "date": "2026-12-10",
+   "time": "19:50",
+   "court": "Torrevilano 1Abre en una ventana nueva.",
    "round": 9,
    "result": null,
    "url": "https://www.voleibolcentromadrid.com/partidos/1747",
-   "status": "sin_hora"
+   "status": "provisional"
+  },
+  {
+   "id": "1751",
+   "home": "NewTeam",
+   "away": "Club Irlandesas",
+   "date": "2026-12-13",
+   "time": "09:30",
+   "court": "Richmond 1Abre en una ventana nueva.",
+   "round": null,
+   "result": null,
+   "url": "https://www.voleibolcentromadrid.com/partidos/1751",
+   "status": "provisional"
+  },
+  {
+   "id": "1748",
+   "home": "VK Voley",
+   "away": "Gladiadoras",
+   "date": "2026-12-13",
+   "time": "11:30",
+   "court": "Estrecho 2Abre en una ventana nueva.",
+   "round": null,
+   "result": null,
+   "url": "https://www.voleibolcentromadrid.com/partidos/1748",
+   "status": "provisional"
+  },
+  {
+   "id": "1749",
+   "home": "Plaza Castilla A",
+   "away": "CV Ciudad de Guadalajara",
+   "date": "2026-12-13",
+   "time": "15:30",
+   "court": "Greenfield 1Abre en una ventana nueva.",
+   "round": null,
+   "result": null,
+   "url": "https://www.voleibolcentromadrid.com/partidos/1749",
+   "status": "provisional"
+  },
+  {
+   "id": "1750",
+   "home": "Feel Alcobendas",
+   "away": "Mix2",
+   "date": "2026-12-13",
+   "time": "19:30",
+   "court": "Estrecho 3Abre en una ventana nueva.",
+   "round": null,
+   "result": null,
+   "url": "https://www.voleibolcentromadrid.com/partidos/1750",
+   "status": "provisional"
   },
   {
    "id": "1744",
@@ -765,6 +821,7 @@
   "1766": [
    "confirmed",
    "reminder"
-  ]
+  ],
+  "1747": []
  }
 }
