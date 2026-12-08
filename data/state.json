@@ -1,7 +1,7 @@
 {
  "team": "Feel Alcobendas",
  "group": "Femenino · Oro · Fase 1 · Grupo B",
- "fetched_at": "2026-12-08T02:52:18+01:00",
+ "fetched_at": "2026-12-08T14:06:08+01:00",
  "source": "https://www.voleibolcentromadrid.com/liga?gender=F&level=ORO&status=all",
  "standings": [
   {
@@ -706,7 +706,7 @@
    "round": 4,
    "result": null,
    "url": "https://www.voleibolcentromadrid.com/partidos/1754",
-   "status": "provisional"
+   "status": "confirmado"
   },
   {
    "id": "1747",
@@ -718,7 +718,7 @@
    "round": 9,
    "result": null,
    "url": "https://www.voleibolcentromadrid.com/partidos/1747",
-   "status": "provisional"
+   "status": "confirmado"
   },
   {
    "id": "1748",
@@ -730,7 +730,7 @@
    "round": null,
    "result": null,
    "url": "https://www.voleibolcentromadrid.com/partidos/1748",
-   "status": "provisional"
+   "status": "confirmado"
   },
   {
    "id": "1751",
@@ -742,7 +742,7 @@
    "round": null,
    "result": null,
    "url": "https://www.voleibolcentromadrid.com/partidos/1751",
-   "status": "provisional"
+   "status": "confirmado"
   },
   {
    "id": "1749",
@@ -754,7 +754,7 @@
    "round": null,
    "result": null,
    "url": "https://www.voleibolcentromadrid.com/partidos/1749",
-   "status": "provisional"
+   "status": "confirmado"
   },
   {
    "id": "1750",
@@ -766,7 +766,7 @@
    "round": null,
    "result": null,
    "url": "https://www.voleibolcentromadrid.com/partidos/1750",
-   "status": "provisional"
+   "status": "confirmado"
   },
   {
    "id": "1744",
@@ -822,6 +822,11 @@
    "confirmed",
    "reminder"
   ],
-  "1747": []
+  "1747": [
+   "confirmed"
+  ],
+  "1750": [
+   "confirmed"
+  ]
  }
 }
