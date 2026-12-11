@@ -1,7 +1,7 @@
 {
  "team": "Feel Alcobendas",
  "group": "Femenino · Oro · Fase 1 · Grupo B",
- "fetched_at": "2026-12-10T20:35:11+01:00",
+ "fetched_at": "2026-12-11T11:09:13+01:00",
  "source": "https://www.voleibolcentromadrid.com/liga?gender=F&level=ORO&status=all",
  "standings": [
   {
@@ -21,33 +21,47 @@
   {
    "pos": 2,
    "team": "Chipirón",
-   "pj": 6,
-   "g3": 3,
+   "pj": 7,
+   "g3": 4,
    "g2": 2,
    "p1": 1,
    "p0": 0,
-   "sf": 17,
+   "sf": 20,
    "sc": 9,
-   "pf": 570,
-   "pc": 518,
-   "pts": 14
+   "pf": 645,
+   "pc": 559,
+   "pts": 17
   },
   {
    "pos": 3,
    "team": "Gladiadoras",
-   "pj": 6,
+   "pj": 7,
    "g3": 4,
    "g2": 0,
    "p1": 1,
-   "p0": 1,
+   "p0": 2,
    "sf": 15,
-   "sc": 8,
-   "pf": 525,
-   "pc": 490,
+   "sc": 11,
+   "pf": 566,
+   "pc": 565,
    "pts": 13
   },
   {
    "pos": 4,
+   "team": "NewTeam",
+   "pj": 6,
+   "g3": 2,
+   "g2": 1,
+   "p1": 1,
+   "p0": 2,
+   "sf": 13,
+   "sc": 11,
+   "pf": 523,
+   "pc": 501,
+   "pts": 9
+  },
+  {
+   "pos": 5,
    "team": "CV Ciudad de Guadalajara",
    "pj": 6,
    "g3": 2,
@@ -61,7 +75,7 @@
    "pts": 9
   },
   {
-   "pos": 5,
+   "pos": 6,
    "team": "Club Irlandesas",
    "pj": 7,
    "g3": 3,
@@ -73,20 +87,6 @@
    "pf": 476,
    "pc": 528,
    "pts": 9
-  },
-  {
-   "pos": 6,
-   "team": "NewTeam",
-   "pj": 5,
-   "g3": 1,
-   "g2": 1,
-   "p1": 1,
-   "p0": 2,
-   "sf": 10,
-   "sc": 11,
-   "pf": 447,
-   "pc": 437,
-   "pts": 6
   },
   {
    "pos": 7,
@@ -105,15 +105,15 @@
   {
    "pos": 8,
    "team": "Feel Alcobendas",
-   "pj": 6,
+   "pj": 7,
    "g3": 1,
    "g2": 0,
    "p1": 1,
-   "p0": 4,
+   "p0": 5,
    "sf": 7,
-   "sc": 15,
-   "pf": 445,
-   "pc": 484,
+   "sc": 18,
+   "pf": 509,
+   "pc": 560,
    "pts": 4
   },
   {
@@ -704,9 +704,17 @@
    "time": "19:30",
    "court": "Estrecho 3Abre en una ventana nueva.",
    "round": 4,
-   "result": null,
+   "result": {
+    "home": 0,
+    "away": 3,
+    "sets": [
+     "5-25",
+     "23-25",
+     "13-25"
+    ]
+   },
    "url": "https://www.voleibolcentromadrid.com/partidos/1754",
-   "status": "confirmado"
+   "status": "jugado"
   },
   {
    "id": "1747",
@@ -716,9 +724,17 @@
    "time": "19:50",
    "court": "Torrevilano 1Abre en una ventana nueva.",
    "round": 9,
-   "result": null,
+   "result": {
+    "home": 3,
+    "away": 0,
+    "sets": [
+     "26-24",
+     "25-23",
+     "25-17"
+    ]
+   },
    "url": "https://www.voleibolcentromadrid.com/partidos/1747",
-   "status": "confirmado"
+   "status": "jugado"
   },
   {
    "id": "1748",
@@ -769,18 +785,6 @@
    "status": "confirmado"
   },
   {
-   "id": "1744",
-   "home": "VK Voley",
-   "away": "CV Ciudad de Guadalajara",
-   "date": "2026-12-20",
-   "time": "11:30",
-   "court": "Greenfield 2Abre en una ventana nueva.",
-   "round": 9,
-   "result": null,
-   "url": "https://www.voleibolcentromadrid.com/partidos/1744",
-   "status": "provisional"
-  },
-  {
    "id": "1757",
    "home": "Mix2",
    "away": "NewTeam",
@@ -790,6 +794,18 @@
    "round": 5,
    "result": null,
    "url": "https://www.voleibolcentromadrid.com/partidos/1757",
+   "status": "provisional"
+  },
+  {
+   "id": "1744",
+   "home": "VK Voley",
+   "away": "CV Ciudad de Guadalajara",
+   "date": "2026-12-20",
+   "time": "11:30",
+   "court": "Greenfield 2Abre en una ventana nueva.",
+   "round": 9,
+   "result": null,
+   "url": "https://www.voleibolcentromadrid.com/partidos/1744",
    "status": "provisional"
   },
   {
