@@ -908,5 +908,6 @@
    "confirmed",
    "reminder"
   ]
- }
+ },
+ "scrape_error": "Page.wait_for_selector: Timeout 30000ms exceeded.\nCall log:\n  - waiting for locator(\".public-league-match-schedule\") to be visible\n"
 }
